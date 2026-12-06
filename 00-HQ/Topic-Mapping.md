@@ -11,6 +11,7 @@ Setiap klien agen travel WAJIB memiliki 1 Topic sendiri di Grup Telegram Agency 
 | :--- | :--- | :--- | :--- |
 | `#HQ` | `00-HQ/` | Internal | Komando umum, cek semua deadline, rekap lintas klien |
 | `#Travel-Nusantara` | `03-Clients/Travel-Nusantara/` | Simulasi / Aktif | Contoh klien pertama untuk tes alur kerja |
+| `#Al-Rahmah-Tour` | `03-Clients/Al-Rahmah-Tour/` | Aktif | Klien agen Umroh keberangkatan Juanda Surabaya |
 
 ## Cara Menambah Klien Baru
 1. Buat Topic baru di Grup Telegram Agency (mis. `#Bali-Holiday`).
