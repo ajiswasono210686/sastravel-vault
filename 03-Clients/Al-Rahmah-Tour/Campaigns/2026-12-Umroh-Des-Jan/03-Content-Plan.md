@@ -11,14 +11,14 @@ updated_at: 2026-12-06
 # Rencana Konten Organik: Umroh Des 2026 – Jan 2027 — Al-Rahmah Tour & Travel
 
 ## Jadwal Posting Singkat (11 – 31 Desember 2026)
-| Periode | Platform | Format | Tema / Angle | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| 11–13 Des | Reels / TikTok | Video 1 | Angle Emosional: Berangkatkan Orang Tua di Musim Sejuk Des–Jan | Draft |
-| 14–16 Des | IG & FB | Carousel 1 | Rincian Paket Umroh Garuda Juanda Mulai Rp 32,9 Juta | Draft |
-| 17–20 Des | Reels / TikTok | Video 2 | Angle Fasilitas: Lounge Juanda + Free Thoif & Kereta Gantung | Draft |
-| 21–24 Des | IG & FB | Carousel 2 | Panduan Memilih Paket (9 Hari, 12 Hari, Arbain 16 Hari, Plus Turki) | Draft |
-| 25–28 Des | Reels / TikTok | Video 3 | Angle Social Proof: 3 Jadwal SOLD OUT, Amankan Seat Januari 2027 | Draft |
-| 15 & 27 Des | WhatsApp | Broadcast | Direct Promo & Last Call Kuota Januari 2027 | Draft |
+| Periode     | Platform       | Format     | Tema / Angle                                                        | Status |
+| :---------- | :------------- | :--------- | :------------------------------------------------------------------ | :----- |
+| 11–13 Des   | Reels / TikTok | Video 1    | Angle Emosional: Berangkatkan Orang Tua di Musim Sejuk Des–Jan      | Draft  |
+| 14–16 Des   | IG & FB        | Carousel 1 | Rincian Paket Umroh Garuda Juanda Mulai Rp 32,9 Juta                | Draft  |
+| 17–20 Des   | Reels / TikTok | Video 2    | Angle Fasilitas: Lounge Juanda + Free Thoif & Kereta Gantung        | Draft  |
+| 21–24 Des   | IG & FB        | Carousel 2 | Panduan Memilih Paket (9 Hari, 12 Hari, Arbain 16 Hari, Plus Turki) | Draft  |
+| 25–28 Des   | Reels / TikTok | Video 3    | Angle Social Proof: 3 Jadwal SOLD OUT, Amankan Seat Januari 2027    | Draft  |
+| 15 & 27 Des | WhatsApp       | Broadcast  | Direct Promo & Last Call Kuota Januari 2027                         | Draft  |
 
 ---
 
