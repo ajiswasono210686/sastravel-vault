@@ -15,5 +15,6 @@ Folder ini adalah **ensiklopedia bisnis travel** milik agensi. Berbeda dengan `0
 ## Daftar Artikel Wiki
 - **Destinasi:**
   - [[04-Wiki/Destinations/Labuan-Bajo|Wiki Destinasi: Labuan Bajo]]
+  - [[04-Wiki/Destinations/Umroh-Mekkah-Madinah|Wiki Destinasi: Umroh (Mekkah & Madinah)]]
 - **Formula Konten & Iklan:**
   - [[04-Wiki/Ads-Formulas/Travel-Promo-Hooks|Bank Formula Hook & Angle Iklan Travel]]
