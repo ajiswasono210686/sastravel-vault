@@ -1,0 +1,57 @@
+{
+  "_status": "UJI COBA - JANGAN PUBLISH TANPA APPROVAL MAS AJI DAN PEMBAYARAN TERVERIFIKASI",
+  "name": "Angkasatour",
+  "slug": "angkasatour",
+  "category": "domestik",
+  "category_label": "Wisata Domestik",
+  "package_type": "growth",
+  "duration_days": 14,
+  "active_until": "2027-01-14",
+  "departure_city": "Lombok",
+  "service_focus": "Spesialis private trip Lombok: island hopping dan wisata budaya",
+  "tagline": "Lombok Gateway: Island Hopping & Cultural Delights",
+  "highlights": [
+    "Private trip minimum 2 pax",
+    "Akses Gili Trawangan, Malimbu Hill, Sade Village, Sukarara Village",
+    "Termasuk speedboat ke Gili Trawangan"
+  ],
+  "primary_cta_label": "Hubungi Admin via WhatsApp",
+  "primary_cta_url": "https://wa.me/62822888918",
+  "contact_display": "Medan 0822 888 918 | Bali 0811 222 281",
+  "whatsapp_display": "0822 888 918",
+  "whatsapp_url": "https://wa.me/62822888918",
+  "mandatory_disclaimer": "Jadwal dan harga paket dapat berubah sewaktu-waktu mengikuti ketersediaan seat dan kebijakan maskapai atau vendor.",
+  "image_url": "TBD_HTTPS_URL_COVER_ILUSTRASI_AI",
+  "image_alt": "Ilustrasi cover Lombok Gateway Angkasatour",
+  "image_caption": "Ilustrasi AI (uji coba), menunggu foto asli agen",
+  "period_label": "Jadwal Terdekat",
+  "ai_concierge_enabled": true,
+  "addon_creative": true,
+  "includes": [
+    "Star hotel",
+    "Private transportation",
+    "Entrance tickets",
+    "Meals",
+    "Daily bottled water",
+    "Speedboat to Gili Trawangan"
+  ],
+  "excludes": [
+    "Flight tickets",
+    "Additional tour programs",
+    "Personal expenses"
+  ],
+  "promo_note": "Special Experience: Gili Trawangan, Malimbu Hill, Sukarara Village, Sade Village, Mandalika Circuit Monument, Tanjung Aan Beach",
+  "is_simulation": true,
+  "verification_label": "",
+  "packages": [
+    {
+      "name": "Private Trip Lombok 2D 1N",
+      "note": "Gili Trawangan, Malimbu Hill, Sukarara, Sade, Mandalika, Tanjung Aan. Minimum 2 pax.",
+      "departureDate": "TBD (belum diisi klien)",
+      "airlineOrTransport": "Private transportation (detail belum diisi)",
+      "priceIdr": 1900000,
+      "priceDisplay": "IDR 1.900K/pax"
+    }
+  ],
+  "concierge_prompt": "UJI COBA. Data detail belum lengkap: kebijakan pembatalan, syarat DP, itinerary per jam, Juklak/Juknis booking, dan dokumen peserta belum diisi klien. Jika calon peserta bertanya hal tersebut, arahkan ke WhatsApp Admin. Eskalasi ke admin jika siap transfer DP, minta diskon grup (>10 pax), atau butuh itinerary khusus."
+}
