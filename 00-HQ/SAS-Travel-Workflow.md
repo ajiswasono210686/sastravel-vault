@@ -18,16 +18,18 @@ Brand resmi: **SAS — AI Partner for Travel Ads** (fokus iklan untuk biro perja
 - Tunggu approval Mas Aji sebelum dikirim ke klien.
 - Cek bukti transfer Langkah 6: `python3 ~/.hermes/sastravel_leads.py payments`
 
-## Tahap 3: Produksi & Listing Web (Maks H+3 setelah pembayaran terverifikasi)
+3. Tahap 3: Produksi & Listing Web (Maks H+3 setelah pembayaran terverifikasi)
 1. `researcher`: buat `02-Research.md` (riset destinasi, kompetitor, audiens).
 2. `creative-creator`: buat materi visual Add-On dan gambar web (`generate-partner-image`) jika klien belum punya foto.
 3. `content-ads`: susun `03-Content-Plan.md` dan `04-Ads-Kit.md` (copywriting, targeting, struktur kampanye Meta/TikTok/Google Ads di akun iklan klien).
 4. Setelah approval Mas Aji, Lead Agent menerbitkan profil, paket, dan prompt AI CS 24 Jam ke website via `sastravel_supa.py upsert-partner` (ikuti skill `travel-web-upsert`).
+5. **Akses Login Klien:** Setelah listing tayang, Lead Agent wajib mengingatkan Mas Aji di #HQ untuk membuat akun login klien lewat tombol "Akses Login Klien" di /admin agar klien bisa mengakses Portal Partner 24 Jam.
 
-## Tahap 4: Monitoring, Laporan & Perpanjangan
-- `reporter`: pantau performa iklan & leads, simpan `05-Report.md`, kirim usulan optimasi ke `/admin`.
-- Web Ops (skill `travel-web-ops`): pengingat perpanjangan H-3 sebelum `active_until` habis.
+4. Tahap 4: Monitoring, Laporan & Perpanjangan
+- `reporter`: pantau performa iklan & leads, simpan `05-Report.md`, sertakan data DP_PAID dan nominal DP (jika ada) dari Traveler Leads (UTM) untuk kalkulasi ROAS, lalu kirim usulan optimasi ke `/admin`.
+- Web Ops (skill `travel-web-ops`): pengingat perpanjangan H-3 sebelum `active_until` habis (ingatkan klien bahwa akses Portal Partner akan tutup otomatis setelah tanggal tersebut).
 - Radar Travel Viral (skill `travel-viral-radar`): riset harian dan artikel mingguan Kamis.
+- Setiap klien Paket Starter & Growth otomatis mendapat fasilitas Akses Portal Partner Live 24 Jam.
 
 ## Aturan Delegasi
 - Delegasi ke spesialis WAJIB lewat terminal dengan timeout minimal 180 detik, satu tugas per panggilan:
